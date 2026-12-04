@@ -1,7 +1,7 @@
 {
   "league_id": 111626,
   "sport": "NFL",
-  "synced_at": "2026-12-03T09:50:42.770426822Z",
+  "synced_at": "2026-12-04T10:08:21.032105385Z",
   "items": [
     {
       "timeEpochMilli": "1796248221000",
@@ -24817,8 +24817,8 @@
             "nameFull": "Jaydon Blue",
             "nameShort": "J. Blue",
             "position": "RB",
-            "proTeamAbbreviation": "FA",
-            "nflByeWeek": 0,
+            "proTeamAbbreviation": "PHI",
+            "nflByeWeek": 10,
             "positionEligibility": [
               "RB"
             ]
@@ -53887,8 +53887,8 @@
             "nameFull": "Jaydon Blue",
             "nameShort": "J. Blue",
             "position": "RB",
-            "proTeamAbbreviation": "FA",
-            "nflByeWeek": 0,
+            "proTeamAbbreviation": "PHI",
+            "nflByeWeek": 10,
             "positionEligibility": [
               "RB"
             ]
@@ -91012,7 +91012,7 @@
         "player": {
           "proPlayer": {
             "id": 15568,
-            "nameFull": "AJ Dillon",
+            "nameFull": "A.J. Dillon",
             "nameShort": "A. Dillon",
             "position": "RB",
             "proTeamAbbreviation": "PHI",
@@ -99124,7 +99124,7 @@
         "player": {
           "proPlayer": {
             "id": 15568,
-            "nameFull": "AJ Dillon",
+            "nameFull": "A.J. Dillon",
             "nameShort": "A. Dillon",
             "position": "RB",
             "proTeamAbbreviation": "PHI",
@@ -99488,7 +99488,7 @@
         "player": {
           "proPlayer": {
             "id": 15568,
-            "nameFull": "AJ Dillon",
+            "nameFull": "A.J. Dillon",
             "nameShort": "A. Dillon",
             "position": "RB",
             "proTeamAbbreviation": "PHI",
@@ -104480,7 +104480,7 @@
         "player": {
           "proPlayer": {
             "id": 15568,
-            "nameFull": "AJ Dillon",
+            "nameFull": "A.J. Dillon",
             "nameShort": "A. Dillon",
             "position": "RB",
             "proTeamAbbreviation": "PHI",
@@ -104636,7 +104636,7 @@
         "player": {
           "proPlayer": {
             "id": 15568,
-            "nameFull": "AJ Dillon",
+            "nameFull": "A.J. Dillon",
             "nameShort": "A. Dillon",
             "position": "RB",
             "proTeamAbbreviation": "PHI",
@@ -114048,7 +114048,7 @@
         "player": {
           "proPlayer": {
             "id": 15568,
-            "nameFull": "AJ Dillon",
+            "nameFull": "A.J. Dillon",
             "nameShort": "A. Dillon",
             "position": "RB",
             "proTeamAbbreviation": "PHI",
@@ -120080,7 +120080,7 @@
         "player": {
           "proPlayer": {
             "id": 15568,
-            "nameFull": "AJ Dillon",
+            "nameFull": "A.J. Dillon",
             "nameShort": "A. Dillon",
             "position": "RB",
             "proTeamAbbreviation": "PHI",
@@ -146444,7 +146444,7 @@
         "player": {
           "proPlayer": {
             "id": 15568,
-            "nameFull": "AJ Dillon",
+            "nameFull": "A.J. Dillon",
             "nameShort": "A. Dillon",
             "position": "RB",
             "proTeamAbbreviation": "PHI",
@@ -151488,7 +151488,7 @@
         "player": {
           "proPlayer": {
             "id": 15568,
-            "nameFull": "AJ Dillon",
+            "nameFull": "A.J. Dillon",
             "nameShort": "A. Dillon",
             "position": "RB",
             "proTeamAbbreviation": "PHI",
@@ -167972,7 +167972,7 @@
         "player": {
           "proPlayer": {
             "id": 15568,
-            "nameFull": "AJ Dillon",
+            "nameFull": "A.J. Dillon",
             "nameShort": "A. Dillon",
             "position": "RB",
             "proTeamAbbreviation": "PHI",
@@ -169324,7 +169324,7 @@
         "player": {
           "proPlayer": {
             "id": 15568,
-            "nameFull": "AJ Dillon",
+            "nameFull": "A.J. Dillon",
             "nameShort": "A. Dillon",
             "position": "RB",
             "proTeamAbbreviation": "PHI",
@@ -178892,7 +178892,7 @@
         "player": {
           "proPlayer": {
             "id": 15568,
-            "nameFull": "AJ Dillon",
+            "nameFull": "A.J. Dillon",
             "nameShort": "A. Dillon",
             "position": "RB",
             "proTeamAbbreviation": "PHI",
