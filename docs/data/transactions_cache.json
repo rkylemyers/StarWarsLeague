@@ -1,8 +1,112 @@
 {
   "league_id": 111626,
   "sport": "NFL",
-  "synced_at": "2026-12-09T04:41:18.998441757Z",
+  "synced_at": "2026-12-09T23:04:49.648641048Z",
   "items": [
+    {
+      "timeEpochMilli": "1796814000000",
+      "transaction": {
+        "type": "TRANSACTION_CLAIM",
+        "player": {
+          "proPlayer": {
+            "id": 18489,
+            "nameFull": "Sione Vaki",
+            "nameShort": "S. Vaki",
+            "position": "RB",
+            "proTeamAbbreviation": "DET",
+            "nflByeWeek": 6,
+            "positionEligibility": [
+              "RB"
+            ]
+          }
+        },
+        "team": {
+          "id": 788025,
+          "name": "Darth Bane",
+          "recordOverall": {
+            "wins": 0,
+            "losses": 0,
+            "ties": 0,
+            "winPercentage": {
+              "value": 0,
+              "formatted": ""
+            },
+            "rank": 0,
+            "formatted": ""
+          },
+          "pointsFor": {
+            "value": 0,
+            "formatted": ""
+          },
+          "pointsAgainst": {
+            "value": 0,
+            "formatted": ""
+          },
+          "streak": {
+            "value": 0,
+            "formatted": ""
+          },
+          "waiverPosition": 0,
+          "waiverAcquisitionBudget": {
+            "value": 0,
+            "formatted": ""
+          },
+          "owners": null
+        }
+      }
+    },
+    {
+      "timeEpochMilli": "1796814000000",
+      "transaction": {
+        "type": "TRANSACTION_DROP",
+        "player": {
+          "proPlayer": {
+            "id": 20063,
+            "nameFull": "Jadarian Price",
+            "nameShort": "J. Price",
+            "position": "RB",
+            "proTeamAbbreviation": "SEA",
+            "nflByeWeek": 11,
+            "positionEligibility": [
+              "RB"
+            ]
+          }
+        },
+        "team": {
+          "id": 788025,
+          "name": "Darth Bane",
+          "recordOverall": {
+            "wins": 0,
+            "losses": 0,
+            "ties": 0,
+            "winPercentage": {
+              "value": 0,
+              "formatted": ""
+            },
+            "rank": 0,
+            "formatted": ""
+          },
+          "pointsFor": {
+            "value": 0,
+            "formatted": ""
+          },
+          "pointsAgainst": {
+            "value": 0,
+            "formatted": ""
+          },
+          "streak": {
+            "value": 0,
+            "formatted": ""
+          },
+          "waiverPosition": 0,
+          "waiverAcquisitionBudget": {
+            "value": 0,
+            "formatted": ""
+          },
+          "owners": null
+        }
+      }
+    },
     {
       "timeEpochMilli": "1796504965000",
       "transaction": {
@@ -33814,8 +33918,8 @@
             "nameFull": "Joe Mixon",
             "nameShort": "J. Mixon",
             "position": "RB",
-            "proTeamAbbreviation": "FA",
-            "nflByeWeek": 0,
+            "proTeamAbbreviation": "SEA",
+            "nflByeWeek": 11,
             "positionEligibility": [
               "RB"
             ]
@@ -44058,8 +44162,8 @@
             "nameFull": "Joe Mixon",
             "nameShort": "J. Mixon",
             "position": "RB",
-            "proTeamAbbreviation": "FA",
-            "nflByeWeek": 0,
+            "proTeamAbbreviation": "SEA",
+            "nflByeWeek": 11,
             "positionEligibility": [
               "RB"
             ]
@@ -49726,8 +49830,8 @@
             "nameFull": "Joe Mixon",
             "nameShort": "J. Mixon",
             "position": "RB",
-            "proTeamAbbreviation": "FA",
-            "nflByeWeek": 0,
+            "proTeamAbbreviation": "SEA",
+            "nflByeWeek": 11,
             "positionEligibility": [
               "RB"
             ]
@@ -63975,8 +64079,8 @@
             "nameFull": "Joe Mixon",
             "nameShort": "J. Mixon",
             "position": "RB",
-            "proTeamAbbreviation": "FA",
-            "nflByeWeek": 0,
+            "proTeamAbbreviation": "SEA",
+            "nflByeWeek": 11,
             "positionEligibility": [
               "RB"
             ]
@@ -85607,8 +85711,8 @@
             "nameFull": "Joe Mixon",
             "nameShort": "J. Mixon",
             "position": "RB",
-            "proTeamAbbreviation": "FA",
-            "nflByeWeek": 0,
+            "proTeamAbbreviation": "SEA",
+            "nflByeWeek": 11,
             "positionEligibility": [
               "RB"
             ]
@@ -94395,8 +94499,8 @@
             "nameFull": "Joe Mixon",
             "nameShort": "J. Mixon",
             "position": "RB",
-            "proTeamAbbreviation": "FA",
-            "nflByeWeek": 0,
+            "proTeamAbbreviation": "SEA",
+            "nflByeWeek": 11,
             "positionEligibility": [
               "RB"
             ]
@@ -107967,8 +108071,8 @@
             "nameFull": "Joe Mixon",
             "nameShort": "J. Mixon",
             "position": "RB",
-            "proTeamAbbreviation": "FA",
-            "nflByeWeek": 0,
+            "proTeamAbbreviation": "SEA",
+            "nflByeWeek": 11,
             "positionEligibility": [
               "RB"
             ]
@@ -123775,8 +123879,8 @@
             "nameFull": "Joe Mixon",
             "nameShort": "J. Mixon",
             "position": "RB",
-            "proTeamAbbreviation": "FA",
-            "nflByeWeek": 0,
+            "proTeamAbbreviation": "SEA",
+            "nflByeWeek": 11,
             "positionEligibility": [
               "RB"
             ]
@@ -141195,8 +141299,8 @@
             "nameFull": "Joe Mixon",
             "nameShort": "J. Mixon",
             "position": "RB",
-            "proTeamAbbreviation": "FA",
-            "nflByeWeek": 0,
+            "proTeamAbbreviation": "SEA",
+            "nflByeWeek": 11,
             "positionEligibility": [
               "RB"
             ]
@@ -155599,8 +155703,8 @@
             "nameFull": "Joe Mixon",
             "nameShort": "J. Mixon",
             "position": "RB",
-            "proTeamAbbreviation": "FA",
-            "nflByeWeek": 0,
+            "proTeamAbbreviation": "SEA",
+            "nflByeWeek": 11,
             "positionEligibility": [
               "RB"
             ]
@@ -169171,8 +169275,8 @@
             "nameFull": "Joe Mixon",
             "nameShort": "J. Mixon",
             "position": "RB",
-            "proTeamAbbreviation": "FA",
-            "nflByeWeek": 0,
+            "proTeamAbbreviation": "SEA",
+            "nflByeWeek": 11,
             "positionEligibility": [
               "RB"
             ]
@@ -174319,8 +174423,8 @@
             "nameFull": "Joe Mixon",
             "nameShort": "J. Mixon",
             "position": "RB",
-            "proTeamAbbreviation": "FA",
-            "nflByeWeek": 0,
+            "proTeamAbbreviation": "SEA",
+            "nflByeWeek": 11,
             "positionEligibility": [
               "RB"
             ]
@@ -184667,8 +184771,8 @@
             "nameFull": "Joe Mixon",
             "nameShort": "J. Mixon",
             "position": "RB",
-            "proTeamAbbreviation": "FA",
-            "nflByeWeek": 0,
+            "proTeamAbbreviation": "SEA",
+            "nflByeWeek": 11,
             "positionEligibility": [
               "RB"
             ]
@@ -209159,8 +209263,8 @@
             "nameFull": "Joe Mixon",
             "nameShort": "J. Mixon",
             "position": "RB",
-            "proTeamAbbreviation": "FA",
-            "nflByeWeek": 0,
+            "proTeamAbbreviation": "SEA",
+            "nflByeWeek": 11,
             "positionEligibility": [
               "RB"
             ]
@@ -218831,8 +218935,8 @@
             "nameFull": "Joe Mixon",
             "nameShort": "J. Mixon",
             "position": "RB",
-            "proTeamAbbreviation": "FA",
-            "nflByeWeek": 0,
+            "proTeamAbbreviation": "SEA",
+            "nflByeWeek": 11,
             "positionEligibility": [
               "RB"
             ]
@@ -241867,8 +241971,8 @@
             "nameFull": "Joe Mixon",
             "nameShort": "J. Mixon",
             "position": "RB",
-            "proTeamAbbreviation": "FA",
-            "nflByeWeek": 0,
+            "proTeamAbbreviation": "SEA",
+            "nflByeWeek": 11,
             "positionEligibility": [
               "RB"
             ]
@@ -249095,8 +249199,8 @@
             "nameFull": "Joe Mixon",
             "nameShort": "J. Mixon",
             "position": "RB",
-            "proTeamAbbreviation": "FA",
-            "nflByeWeek": 0,
+            "proTeamAbbreviation": "SEA",
+            "nflByeWeek": 11,
             "positionEligibility": [
               "RB"
             ]
@@ -271247,8 +271351,8 @@
             "nameFull": "Joe Mixon",
             "nameShort": "J. Mixon",
             "position": "RB",
-            "proTeamAbbreviation": "FA",
-            "nflByeWeek": 0,
+            "proTeamAbbreviation": "SEA",
+            "nflByeWeek": 11,
             "positionEligibility": [
               "RB"
             ]
@@ -472535,7 +472639,7 @@
                 "value": -1,
                 "formatted": "L1"
               },
-              "waiverPosition": 11,
+              "waiverPosition": 12,
               "waiverAcquisitionBudget": {
                 "value": 0,
                 "formatted": ""
@@ -472573,7 +472677,7 @@
                 "value": 3,
                 "formatted": "W3"
               },
-              "waiverPosition": 12,
+              "waiverPosition": 11,
               "waiverAcquisitionBudget": {
                 "value": 0,
                 "formatted": ""
@@ -473132,7 +473236,7 @@
                 "value": -2,
                 "formatted": "L2"
               },
-              "waiverPosition": 11,
+              "waiverPosition": 12,
               "waiverAcquisitionBudget": {
                 "value": 0,
                 "formatted": ""
@@ -473252,7 +473356,7 @@
                 "value": -3,
                 "formatted": "L3"
               },
-              "waiverPosition": 12,
+              "waiverPosition": 11,
               "waiverAcquisitionBudget": {
                 "value": 0,
                 "formatted": ""
@@ -473659,7 +473763,7 @@
                 "value": -1,
                 "formatted": "L1"
               },
-              "waiverPosition": 11,
+              "waiverPosition": 12,
               "waiverAcquisitionBudget": {
                 "value": 0,
                 "formatted": ""
@@ -473773,7 +473877,7 @@
                 "value": -2,
                 "formatted": "L2"
               },
-              "waiverPosition": 12,
+              "waiverPosition": 11,
               "waiverAcquisitionBudget": {
                 "value": 0,
                 "formatted": ""
@@ -473984,7 +474088,7 @@
                 "value": -1,
                 "formatted": "L1"
               },
-              "waiverPosition": 11,
+              "waiverPosition": 12,
               "waiverAcquisitionBudget": {
                 "value": 0,
                 "formatted": ""
@@ -474218,7 +474322,7 @@
                 "value": -2,
                 "formatted": "L2"
               },
-              "waiverPosition": 12,
+              "waiverPosition": 11,
               "waiverAcquisitionBudget": {
                 "value": 0,
                 "formatted": ""
@@ -474347,7 +474451,7 @@
                 "value": -2,
                 "formatted": "L2"
               },
-              "waiverPosition": 12,
+              "waiverPosition": 11,
               "waiverAcquisitionBudget": {
                 "value": 0,
                 "formatted": ""
@@ -474467,7 +474571,7 @@
                 "value": -1,
                 "formatted": "L1"
               },
-              "waiverPosition": 11,
+              "waiverPosition": 12,
               "waiverAcquisitionBudget": {
                 "value": 0,
                 "formatted": ""
@@ -474950,7 +475054,7 @@
                 "value": -2,
                 "formatted": "L2"
               },
-              "waiverPosition": 11,
+              "waiverPosition": 12,
               "waiverAcquisitionBudget": {
                 "value": 0,
                 "formatted": ""
@@ -475108,7 +475212,7 @@
                 "value": -1,
                 "formatted": "L1"
               },
-              "waiverPosition": 12,
+              "waiverPosition": 11,
               "waiverAcquisitionBudget": {
                 "value": 0,
                 "formatted": ""
@@ -475547,7 +475651,7 @@
                 "value": -5,
                 "formatted": "L5"
               },
-              "waiverPosition": 11,
+              "waiverPosition": 12,
               "waiverAcquisitionBudget": {
                 "value": 0,
                 "formatted": ""
@@ -475705,7 +475809,7 @@
                 "value": 1,
                 "formatted": "W1"
               },
-              "waiverPosition": 12,
+              "waiverPosition": 11,
               "waiverAcquisitionBudget": {
                 "value": 0,
                 "formatted": ""
@@ -475954,7 +476058,7 @@
                 "value": -1,
                 "formatted": "L1"
               },
-              "waiverPosition": 11,
+              "waiverPosition": 12,
               "waiverAcquisitionBudget": {
                 "value": 0,
                 "formatted": ""
@@ -476074,7 +476178,7 @@
                 "value": 3,
                 "formatted": "W3"
               },
-              "waiverPosition": 12,
+              "waiverPosition": 11,
               "waiverAcquisitionBudget": {
                 "value": 0,
                 "formatted": ""
@@ -476399,7 +476503,7 @@
                 "value": 3,
                 "formatted": "W3"
               },
-              "waiverPosition": 11,
+              "waiverPosition": 12,
               "waiverAcquisitionBudget": {
                 "value": 0,
                 "formatted": ""
@@ -476475,7 +476579,7 @@
                 "value": -1,
                 "formatted": "L1"
               },
-              "waiverPosition": 12,
+              "waiverPosition": 11,
               "waiverAcquisitionBudget": {
                 "value": 0,
                 "formatted": ""
@@ -476762,7 +476866,7 @@
                 "value": -2,
                 "formatted": "L2"
               },
-              "waiverPosition": 11,
+              "waiverPosition": 12,
               "waiverAcquisitionBudget": {
                 "value": 0,
                 "formatted": ""
@@ -476996,7 +477100,7 @@
                 "value": -7,
                 "formatted": "L7"
               },
-              "waiverPosition": 12,
+              "waiverPosition": 11,
               "waiverAcquisitionBudget": {
                 "value": 0,
                 "formatted": ""
@@ -477283,7 +477387,7 @@
                 "value": -2,
                 "formatted": "L2"
               },
-              "waiverPosition": 11,
+              "waiverPosition": 12,
               "waiverAcquisitionBudget": {
                 "value": 0,
                 "formatted": ""
@@ -477637,7 +477741,7 @@
                 "value": 1,
                 "formatted": "W1"
               },
-              "waiverPosition": 12,
+              "waiverPosition": 11,
               "waiverAcquisitionBudget": {
                 "value": 0,
                 "formatted": ""
@@ -477886,7 +477990,7 @@
                 "value": -1,
                 "formatted": "L1"
               },
-              "waiverPosition": 12,
+              "waiverPosition": 11,
               "waiverAcquisitionBudget": {
                 "value": 0,
                 "formatted": ""
@@ -477924,7 +478028,7 @@
                 "value": 2,
                 "formatted": "W2"
               },
-              "waiverPosition": 11,
+              "waiverPosition": 12,
               "waiverAcquisitionBudget": {
                 "value": 0,
                 "formatted": ""
@@ -478331,7 +478435,7 @@
                 "value": -1,
                 "formatted": "L1"
               },
-              "waiverPosition": 11,
+              "waiverPosition": 12,
               "waiverAcquisitionBudget": {
                 "value": 0,
                 "formatted": ""
@@ -478527,7 +478631,7 @@
                 "value": 2,
                 "formatted": "W2"
               },
-              "waiverPosition": 12,
+              "waiverPosition": 11,
               "waiverAcquisitionBudget": {
                 "value": 0,
                 "formatted": ""
@@ -478890,7 +478994,7 @@
                 "value": -1,
                 "formatted": "L1"
               },
-              "waiverPosition": 11,
+              "waiverPosition": 12,
               "waiverAcquisitionBudget": {
                 "value": 0,
                 "formatted": ""
@@ -479010,7 +479114,7 @@
                 "value": 1,
                 "formatted": "W1"
               },
-              "waiverPosition": 12,
+              "waiverPosition": 11,
               "waiverAcquisitionBudget": {
                 "value": 0,
                 "formatted": ""
@@ -479411,7 +479515,7 @@
                 "value": -1,
                 "formatted": "L1"
               },
-              "waiverPosition": 11,
+              "waiverPosition": 12,
               "waiverAcquisitionBudget": {
                 "value": 0,
                 "formatted": ""
@@ -479569,7 +479673,7 @@
                 "value": -1,
                 "formatted": "L1"
               },
-              "waiverPosition": 12,
+              "waiverPosition": 11,
               "waiverAcquisitionBudget": {
                 "value": 0,
                 "formatted": ""
