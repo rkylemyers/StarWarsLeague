@@ -1,7 +1,7 @@
 {
   "league_id": 111626,
   "sport": "NFL",
-  "synced_at": "2026-12-15T04:27:42.667748568Z",
+  "synced_at": "2026-12-16T03:28:26.202106734Z",
   "items": [
     {
       "timeEpochMilli": "1797025791000",
@@ -479326,26 +479326,26 @@
               "name": "Ashoka Nightmare",
               "recordOverall": {
                 "wins": 9,
-                "losses": 4,
+                "losses": 5,
                 "ties": 0,
                 "winPercentage": {
-                  "value": 0.6923077,
-                  "formatted": ".692"
+                  "value": 0.64285713,
+                  "formatted": ".643"
                 },
                 "rank": 3,
-                "formatted": "9-4"
+                "formatted": "9-5"
               },
               "pointsFor": {
-                "value": 1843.85,
-                "formatted": "1,843.85"
+                "value": 1951.05,
+                "formatted": "1,951.05"
               },
               "pointsAgainst": {
-                "value": 1782.5,
-                "formatted": "1,782.5"
+                "value": 1908.75,
+                "formatted": "1,908.75"
               },
               "streak": {
-                "value": 2,
-                "formatted": "W2"
+                "value": -1,
+                "formatted": "L1"
               },
               "waiverPosition": 4,
               "waiverAcquisitionBudget": {
@@ -479364,26 +479364,26 @@
               "name": "Java the BUTT",
               "recordOverall": {
                 "wins": 8,
-                "losses": 5,
+                "losses": 6,
                 "ties": 0,
                 "winPercentage": {
-                  "value": 0.61538464,
-                  "formatted": ".615"
+                  "value": 0.5714286,
+                  "formatted": ".571"
                 },
                 "rank": 4,
-                "formatted": "8-5"
+                "formatted": "8-6"
               },
               "pointsFor": {
-                "value": 1868.6,
-                "formatted": "1,868.6"
+                "value": 2006.6,
+                "formatted": "2,006.6"
               },
               "pointsAgainst": {
-                "value": 1803.45,
-                "formatted": "1,803.45"
+                "value": 1941.55,
+                "formatted": "1,941.55"
               },
               "streak": {
-                "value": -1,
-                "formatted": "L1"
+                "value": -2,
+                "formatted": "L2"
               },
               "waiverPosition": 2,
               "waiverAcquisitionBudget": {
@@ -479401,27 +479401,27 @@
               "id": 807995,
               "name": "macejaydu",
               "recordOverall": {
-                "wins": 5,
+                "wins": 6,
                 "losses": 8,
                 "ties": 0,
                 "winPercentage": {
-                  "value": 0.3846154,
-                  "formatted": ".385"
+                  "value": 0.42857143,
+                  "formatted": ".429"
                 },
                 "rank": 9,
-                "formatted": "5-8"
+                "formatted": "6-8"
               },
               "pointsFor": {
-                "value": 1770.55,
-                "formatted": "1,770.55"
+                "value": 1908.65,
+                "formatted": "1,908.65"
               },
               "pointsAgainst": {
-                "value": 1871.2,
-                "formatted": "1,871.2"
+                "value": 2009.2,
+                "formatted": "2,009.2"
               },
               "streak": {
-                "value": 1,
-                "formatted": "W1"
+                "value": 2,
+                "formatted": "W2"
               },
               "waiverPosition": 6,
               "waiverAcquisitionBudget": {
@@ -479439,27 +479439,27 @@
               "id": 787863,
               "name": "THE BAD SNATCH",
               "recordOverall": {
-                "wins": 5,
+                "wins": 6,
                 "losses": 8,
                 "ties": 0,
                 "winPercentage": {
-                  "value": 0.3846154,
-                  "formatted": ".385"
+                  "value": 0.42857143,
+                  "formatted": ".429"
                 },
                 "rank": 10,
-                "formatted": "5-8"
+                "formatted": "6-8"
               },
               "pointsFor": {
-                "value": 1554.65,
-                "formatted": "1,554.65"
+                "value": 1680.9,
+                "formatted": "1,680.9"
               },
               "pointsAgainst": {
-                "value": 1743.65,
-                "formatted": "1,743.65"
+                "value": 1850.85,
+                "formatted": "1,850.85"
               },
               "streak": {
-                "value": -2,
-                "formatted": "L2"
+                "value": 1,
+                "formatted": "W1"
               },
               "waiverPosition": 1,
               "waiverAcquisitionBudget": {
@@ -479483,27 +479483,27 @@
               "id": 873137,
               "name": "Sith Seven",
               "recordOverall": {
-                "wins": 9,
+                "wins": 10,
                 "losses": 4,
                 "ties": 0,
                 "winPercentage": {
-                  "value": 0.6923077,
-                  "formatted": ".692"
+                  "value": 0.71428573,
+                  "formatted": ".714"
                 },
                 "rank": 2,
-                "formatted": "9-4"
+                "formatted": "10-4"
               },
               "pointsFor": {
-                "value": 2060.15,
-                "formatted": "2,060.15"
+                "value": 2244.4,
+                "formatted": "2,244.4"
               },
               "pointsAgainst": {
-                "value": 1792.35,
-                "formatted": "1,792.35"
+                "value": 1959.45,
+                "formatted": "1,959.45"
               },
               "streak": {
-                "value": 2,
-                "formatted": "W2"
+                "value": 3,
+                "formatted": "W3"
               },
               "waiverPosition": 8,
               "waiverAcquisitionBudget": {
@@ -479521,27 +479521,27 @@
               "id": 873124,
               "name": "Army",
               "recordOverall": {
-                "wins": 7,
+                "wins": 8,
                 "losses": 6,
                 "ties": 0,
                 "winPercentage": {
-                  "value": 0.53846157,
-                  "formatted": ".538"
+                  "value": 0.5714286,
+                  "formatted": ".571"
                 },
                 "rank": 6,
-                "formatted": "7-6"
+                "formatted": "8-6"
               },
               "pointsFor": {
-                "value": 1805.8,
-                "formatted": "1,805.8"
+                "value": 1977.9,
+                "formatted": "1,977.9"
               },
               "pointsAgainst": {
-                "value": 1725.15,
-                "formatted": "1,725.15"
+                "value": 1811.2,
+                "formatted": "1,811.2"
               },
               "streak": {
-                "value": -3,
-                "formatted": "L3"
+                "value": 1,
+                "formatted": "W1"
               },
               "waiverPosition": 10,
               "waiverAcquisitionBudget": {
@@ -479560,26 +479560,26 @@
               "name": "Finn’s Football Force",
               "recordOverall": {
                 "wins": 7,
-                "losses": 6,
+                "losses": 7,
                 "ties": 0,
                 "winPercentage": {
-                  "value": 0.53846157,
-                  "formatted": ".538"
+                  "value": 0.5,
+                  "formatted": ".500"
                 },
                 "rank": 7,
-                "formatted": "7-6"
+                "formatted": "7-7"
               },
               "pointsFor": {
-                "value": 1783.8,
-                "formatted": "1,783.8"
+                "value": 1950.9,
+                "formatted": "1,950.9"
               },
               "pointsAgainst": {
-                "value": 1658.75,
-                "formatted": "1,658.75"
+                "value": 1843,
+                "formatted": "1,843"
               },
               "streak": {
-                "value": 1,
-                "formatted": "W1"
+                "value": -1,
+                "formatted": "L1"
               },
               "waiverPosition": 9,
               "waiverAcquisitionBudget": {
@@ -479598,26 +479598,26 @@
               "name": "Darth Bane",
               "recordOverall": {
                 "wins": 7,
-                "losses": 6,
+                "losses": 7,
                 "ties": 0,
                 "winPercentage": {
-                  "value": 0.53846157,
-                  "formatted": ".538"
+                  "value": 0.5,
+                  "formatted": ".500"
                 },
                 "rank": 8,
-                "formatted": "7-6"
+                "formatted": "7-7"
               },
               "pointsFor": {
-                "value": 1721.3,
-                "formatted": "1,721.3"
+                "value": 1807.35,
+                "formatted": "1,807.35"
               },
               "pointsAgainst": {
-                "value": 1583.9,
-                "formatted": "1,583.9"
+                "value": 1756,
+                "formatted": "1,756"
               },
               "streak": {
-                "value": -1,
-                "formatted": "L1"
+                "value": -2,
+                "formatted": "L2"
               },
               "waiverPosition": 12,
               "waiverAcquisitionBudget": {
@@ -479641,27 +479641,27 @@
               "id": 1787909,
               "name": "The Death Carr",
               "recordOverall": {
-                "wins": 10,
+                "wins": 11,
                 "losses": 3,
                 "ties": 0,
                 "winPercentage": {
-                  "value": 0.7692308,
-                  "formatted": ".769"
+                  "value": 0.78571427,
+                  "formatted": ".786"
                 },
                 "rank": 1,
-                "formatted": "10-3"
+                "formatted": "11-3"
               },
               "pointsFor": {
-                "value": 1854.1,
-                "formatted": "1,854.1"
+                "value": 1996.8,
+                "formatted": "1,996.8"
               },
               "pointsAgainst": {
-                "value": 1575.2,
-                "formatted": "1,575.2"
+                "value": 1695.7,
+                "formatted": "1,695.7"
               },
               "streak": {
-                "value": 6,
-                "formatted": "W6"
+                "value": 7,
+                "formatted": "W7"
               },
               "waiverPosition": 7,
               "waiverAcquisitionBudget": {
@@ -479679,27 +479679,27 @@
               "id": 786874,
               "name": "Jedi Mind Tricks",
               "recordOverall": {
-                "wins": 7,
+                "wins": 8,
                 "losses": 6,
                 "ties": 0,
                 "winPercentage": {
-                  "value": 0.53846157,
-                  "formatted": ".538"
+                  "value": 0.5714286,
+                  "formatted": ".571"
                 },
                 "rank": 5,
-                "formatted": "7-6"
+                "formatted": "8-6"
               },
               "pointsFor": {
-                "value": 1850.25,
-                "formatted": "1,850.25"
+                "value": 1969.95,
+                "formatted": "1,969.95"
               },
               "pointsAgainst": {
-                "value": 1862.2,
-                "formatted": "1,862.2"
+                "value": 1954.05,
+                "formatted": "1,954.05"
               },
               "streak": {
-                "value": 1,
-                "formatted": "W1"
+                "value": 2,
+                "formatted": "W2"
               },
               "waiverPosition": 3,
               "waiverAcquisitionBudget": {
@@ -479718,26 +479718,26 @@
               "name": "Wookie of the Year",
               "recordOverall": {
                 "wins": 3,
-                "losses": 10,
+                "losses": 11,
                 "ties": 0,
                 "winPercentage": {
-                  "value": 0.23076923,
-                  "formatted": ".231"
+                  "value": 0.21428572,
+                  "formatted": ".214"
                 },
                 "rank": 11,
-                "formatted": "3-10"
+                "formatted": "3-11"
               },
               "pointsFor": {
-                "value": 1533.05,
-                "formatted": "1,533.05"
+                "value": 1653.55,
+                "formatted": "1,653.55"
               },
               "pointsAgainst": {
-                "value": 1895.65,
-                "formatted": "1,895.65"
+                "value": 2038.35,
+                "formatted": "2,038.35"
               },
               "streak": {
-                "value": -5,
-                "formatted": "L5"
+                "value": -6,
+                "formatted": "L6"
               },
               "waiverPosition": 5,
               "waiverAcquisitionBudget": {
@@ -479756,26 +479756,26 @@
               "name": "Mandalorian Mudhorns",
               "recordOverall": {
                 "wins": 1,
-                "losses": 12,
+                "losses": 13,
                 "ties": 0,
                 "winPercentage": {
-                  "value": 0.07692308,
-                  "formatted": ".077"
+                  "value": 0.071428575,
+                  "formatted": ".071"
                 },
                 "rank": 12,
-                "formatted": "1-12"
+                "formatted": "1-13"
               },
               "pointsFor": {
-                "value": 1352.15,
-                "formatted": "1,352.15"
+                "value": 1444,
+                "formatted": "1,444"
               },
               "pointsAgainst": {
-                "value": 1704.25,
-                "formatted": "1,704.25"
+                "value": 1823.95,
+                "formatted": "1,823.95"
               },
               "streak": {
-                "value": -1,
-                "formatted": "L1"
+                "value": -2,
+                "formatted": "L2"
               },
               "waiverPosition": 11,
               "waiverAcquisitionBudget": {
