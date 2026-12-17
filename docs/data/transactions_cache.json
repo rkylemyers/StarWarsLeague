@@ -1,7 +1,7 @@
 {
   "league_id": 111626,
   "sport": "NFL",
-  "synced_at": "2026-12-17T14:54:55.062172289Z",
+  "synced_at": "2026-12-17T23:23:49.80554864Z",
   "items": [
     {
       "timeEpochMilli": "1797418800000",
@@ -71359,8 +71359,8 @@
             "nameFull": "Jaleel McLaughlin",
             "nameShort": "J. McLaughlin",
             "position": "RB",
-            "proTeamAbbreviation": "LAC",
-            "nflByeWeek": 7,
+            "proTeamAbbreviation": "FA",
+            "nflByeWeek": 0,
             "positionEligibility": [
               "RB"
             ]
@@ -85295,8 +85295,8 @@
             "nameFull": "Jaleel McLaughlin",
             "nameShort": "J. McLaughlin",
             "position": "RB",
-            "proTeamAbbreviation": "LAC",
-            "nflByeWeek": 7,
+            "proTeamAbbreviation": "FA",
+            "nflByeWeek": 0,
             "positionEligibility": [
               "RB"
             ]
@@ -87271,8 +87271,8 @@
             "nameFull": "Jaleel McLaughlin",
             "nameShort": "J. McLaughlin",
             "position": "RB",
-            "proTeamAbbreviation": "LAC",
-            "nflByeWeek": 7,
+            "proTeamAbbreviation": "FA",
+            "nflByeWeek": 0,
             "positionEligibility": [
               "RB"
             ]
@@ -104691,8 +104691,8 @@
             "nameFull": "Jaleel McLaughlin",
             "nameShort": "J. McLaughlin",
             "position": "RB",
-            "proTeamAbbreviation": "LAC",
-            "nflByeWeek": 7,
+            "proTeamAbbreviation": "FA",
+            "nflByeWeek": 0,
             "positionEligibility": [
               "RB"
             ]
