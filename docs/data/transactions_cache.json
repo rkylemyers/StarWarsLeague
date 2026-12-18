@@ -1,7 +1,7 @@
 {
   "league_id": 111626,
   "sport": "NFL",
-  "synced_at": "2026-12-18T14:43:46.588833693Z",
+  "synced_at": "2026-12-18T23:21:35.469265344Z",
   "items": [
     {
       "timeEpochMilli": "1797418800000",
@@ -39898,8 +39898,8 @@
             "nameFull": "Michael Badgley",
             "nameShort": "M. Badgley",
             "position": "K",
-            "proTeamAbbreviation": "FA",
-            "nflByeWeek": 0,
+            "proTeamAbbreviation": "PIT",
+            "nflByeWeek": 9,
             "positionEligibility": [
               "K"
             ]
@@ -40470,8 +40470,8 @@
             "nameFull": "Michael Badgley",
             "nameShort": "M. Badgley",
             "position": "K",
-            "proTeamAbbreviation": "FA",
-            "nflByeWeek": 0,
+            "proTeamAbbreviation": "PIT",
+            "nflByeWeek": 9,
             "positionEligibility": [
               "K"
             ]
