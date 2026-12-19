@@ -1,7 +1,7 @@
 {
   "league_id": 111626,
   "sport": "NFL",
-  "synced_at": "2026-12-19T13:51:32.781600157Z",
+  "synced_at": "2026-12-19T22:49:10.098957899Z",
   "items": [
     {
       "timeEpochMilli": "1797672559000",
@@ -90183,8 +90183,8 @@
             "nameFull": "Riley Patterson",
             "nameShort": "R. Patterson",
             "position": "K",
-            "proTeamAbbreviation": "BAL",
-            "nflByeWeek": 13,
+            "proTeamAbbreviation": "FA",
+            "nflByeWeek": 0,
             "positionEligibility": [
               "K"
             ]
@@ -101987,8 +101987,8 @@
             "nameFull": "Riley Patterson",
             "nameShort": "R. Patterson",
             "position": "K",
-            "proTeamAbbreviation": "BAL",
-            "nflByeWeek": 13,
+            "proTeamAbbreviation": "FA",
+            "nflByeWeek": 0,
             "positionEligibility": [
               "K"
             ]
