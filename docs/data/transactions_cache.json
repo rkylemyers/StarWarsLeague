@@ -1,7 +1,7 @@
 {
   "league_id": 111626,
   "sport": "NFL",
-  "synced_at": "2026-12-22T15:35:45.462919292Z",
+  "synced_at": "2026-12-23T00:11:04.686828085Z",
   "items": [
     {
       "timeEpochMilli": "1797672559000",
@@ -32670,8 +32670,8 @@
             "nameFull": "Darius Slayton",
             "nameShort": "D. Slayton",
             "position": "WR",
-            "proTeamAbbreviation": "FA",
-            "nflByeWeek": 0,
+            "proTeamAbbreviation": "MIN",
+            "nflByeWeek": 6,
             "positionEligibility": [
               "WR"
             ]
@@ -43694,8 +43694,8 @@
             "nameFull": "Darius Slayton",
             "nameShort": "D. Slayton",
             "position": "WR",
-            "proTeamAbbreviation": "FA",
-            "nflByeWeek": 0,
+            "proTeamAbbreviation": "MIN",
+            "nflByeWeek": 6,
             "positionEligibility": [
               "WR"
             ]
@@ -63143,8 +63143,8 @@
             "nameFull": "Marquez Valdes-Scantling",
             "nameShort": "M. Valdes-Scantling",
             "position": "WR",
-            "proTeamAbbreviation": "DAL",
-            "nflByeWeek": 14,
+            "proTeamAbbreviation": "FA",
+            "nflByeWeek": 0,
             "positionEligibility": [
               "WR"
             ]
@@ -69643,8 +69643,8 @@
             "nameFull": "Marquez Valdes-Scantling",
             "nameShort": "M. Valdes-Scantling",
             "position": "WR",
-            "proTeamAbbreviation": "DAL",
-            "nflByeWeek": 14,
+            "proTeamAbbreviation": "FA",
+            "nflByeWeek": 0,
             "positionEligibility": [
               "WR"
             ]
@@ -93407,8 +93407,8 @@
             "nameFull": "Marquez Valdes-Scantling",
             "nameShort": "M. Valdes-Scantling",
             "position": "WR",
-            "proTeamAbbreviation": "DAL",
-            "nflByeWeek": 14,
+            "proTeamAbbreviation": "FA",
+            "nflByeWeek": 0,
             "positionEligibility": [
               "WR"
             ]
@@ -115819,8 +115819,8 @@
             "nameFull": "Marquez Valdes-Scantling",
             "nameShort": "M. Valdes-Scantling",
             "position": "WR",
-            "proTeamAbbreviation": "DAL",
-            "nflByeWeek": 14,
+            "proTeamAbbreviation": "FA",
+            "nflByeWeek": 0,
             "positionEligibility": [
               "WR"
             ]
@@ -121487,8 +121487,8 @@
             "nameFull": "Darius Slayton",
             "nameShort": "D. Slayton",
             "position": "WR",
-            "proTeamAbbreviation": "FA",
-            "nflByeWeek": 0,
+            "proTeamAbbreviation": "MIN",
+            "nflByeWeek": 6,
             "positionEligibility": [
               "WR"
             ]
@@ -122735,8 +122735,8 @@
             "nameFull": "Marquez Valdes-Scantling",
             "nameShort": "M. Valdes-Scantling",
             "position": "WR",
-            "proTeamAbbreviation": "DAL",
-            "nflByeWeek": 14,
+            "proTeamAbbreviation": "FA",
+            "nflByeWeek": 0,
             "positionEligibility": [
               "WR"
             ]
@@ -129859,8 +129859,8 @@
             "nameFull": "Darius Slayton",
             "nameShort": "D. Slayton",
             "position": "WR",
-            "proTeamAbbreviation": "FA",
-            "nflByeWeek": 0,
+            "proTeamAbbreviation": "MIN",
+            "nflByeWeek": 6,
             "positionEligibility": [
               "WR"
             ]
@@ -144783,8 +144783,8 @@
             "nameFull": "Marquez Valdes-Scantling",
             "nameShort": "M. Valdes-Scantling",
             "position": "WR",
-            "proTeamAbbreviation": "DAL",
-            "nflByeWeek": 14,
+            "proTeamAbbreviation": "FA",
+            "nflByeWeek": 0,
             "positionEligibility": [
               "WR"
             ]
@@ -167871,8 +167871,8 @@
             "nameFull": "Marquez Valdes-Scantling",
             "nameShort": "M. Valdes-Scantling",
             "position": "WR",
-            "proTeamAbbreviation": "DAL",
-            "nflByeWeek": 14,
+            "proTeamAbbreviation": "FA",
+            "nflByeWeek": 0,
             "positionEligibility": [
               "WR"
             ]
@@ -176347,8 +176347,8 @@
             "nameFull": "Marquez Valdes-Scantling",
             "nameShort": "M. Valdes-Scantling",
             "position": "WR",
-            "proTeamAbbreviation": "DAL",
-            "nflByeWeek": 14,
+            "proTeamAbbreviation": "FA",
+            "nflByeWeek": 0,
             "positionEligibility": [
               "WR"
             ]
@@ -181911,8 +181911,8 @@
             "nameFull": "Darius Slayton",
             "nameShort": "D. Slayton",
             "position": "WR",
-            "proTeamAbbreviation": "FA",
-            "nflByeWeek": 0,
+            "proTeamAbbreviation": "MIN",
+            "nflByeWeek": 6,
             "positionEligibility": [
               "WR"
             ]
@@ -183003,8 +183003,8 @@
             "nameFull": "Marquez Valdes-Scantling",
             "nameShort": "M. Valdes-Scantling",
             "position": "WR",
-            "proTeamAbbreviation": "DAL",
-            "nflByeWeek": 14,
+            "proTeamAbbreviation": "FA",
+            "nflByeWeek": 0,
             "positionEligibility": [
               "WR"
             ]
@@ -193403,8 +193403,8 @@
             "nameFull": "Darius Slayton",
             "nameShort": "D. Slayton",
             "position": "WR",
-            "proTeamAbbreviation": "FA",
-            "nflByeWeek": 0,
+            "proTeamAbbreviation": "MIN",
+            "nflByeWeek": 6,
             "positionEligibility": [
               "WR"
             ]
@@ -211447,8 +211447,8 @@
             "nameFull": "Marquez Valdes-Scantling",
             "nameShort": "M. Valdes-Scantling",
             "position": "WR",
-            "proTeamAbbreviation": "DAL",
-            "nflByeWeek": 14,
+            "proTeamAbbreviation": "FA",
+            "nflByeWeek": 0,
             "positionEligibility": [
               "WR"
             ]
@@ -229075,8 +229075,8 @@
             "nameFull": "Marquez Valdes-Scantling",
             "nameShort": "M. Valdes-Scantling",
             "position": "WR",
-            "proTeamAbbreviation": "DAL",
-            "nflByeWeek": 14,
+            "proTeamAbbreviation": "FA",
+            "nflByeWeek": 0,
             "positionEligibility": [
               "WR"
             ]
@@ -232091,8 +232091,8 @@
             "nameFull": "Marquez Valdes-Scantling",
             "nameShort": "M. Valdes-Scantling",
             "position": "WR",
-            "proTeamAbbreviation": "DAL",
-            "nflByeWeek": 14,
+            "proTeamAbbreviation": "FA",
+            "nflByeWeek": 0,
             "positionEligibility": [
               "WR"
             ]
