@@ -1,7 +1,7 @@
 {
   "league_id": 111626,
   "sport": "NFL",
-  "synced_at": "2026-12-29T16:15:44.995220542Z",
+  "synced_at": "2026-12-30T01:12:31.90766944Z",
   "items": [
     {
       "timeEpochMilli": "1798234416000",
@@ -40106,8 +40106,8 @@
             "nameFull": "Michael Badgley",
             "nameShort": "M. Badgley",
             "position": "K",
-            "proTeamAbbreviation": "PIT",
-            "nflByeWeek": 9,
+            "proTeamAbbreviation": "FA",
+            "nflByeWeek": 0,
             "positionEligibility": [
               "K"
             ]
@@ -40678,8 +40678,8 @@
             "nameFull": "Michael Badgley",
             "nameShort": "M. Badgley",
             "position": "K",
-            "proTeamAbbreviation": "PIT",
-            "nflByeWeek": 9,
+            "proTeamAbbreviation": "FA",
+            "nflByeWeek": 0,
             "positionEligibility": [
               "K"
             ]
@@ -44370,8 +44370,8 @@
             "nameFull": "Jerome Ford",
             "nameShort": "J. Ford",
             "position": "RB",
-            "proTeamAbbreviation": "ARI",
-            "nflByeWeek": 14,
+            "proTeamAbbreviation": "FA",
+            "nflByeWeek": 0,
             "positionEligibility": [
               "RB"
             ]
@@ -50350,8 +50350,8 @@
             "nameFull": "Jerome Ford",
             "nameShort": "J. Ford",
             "position": "RB",
-            "proTeamAbbreviation": "ARI",
-            "nflByeWeek": 14,
+            "proTeamAbbreviation": "FA",
+            "nflByeWeek": 0,
             "positionEligibility": [
               "RB"
             ]
@@ -59243,8 +59243,8 @@
             "nameFull": "Jerome Ford",
             "nameShort": "J. Ford",
             "position": "RB",
-            "proTeamAbbreviation": "ARI",
-            "nflByeWeek": 14,
+            "proTeamAbbreviation": "FA",
+            "nflByeWeek": 0,
             "positionEligibility": [
               "RB"
             ]
@@ -84567,8 +84567,8 @@
             "nameFull": "Jerome Ford",
             "nameShort": "J. Ford",
             "position": "RB",
-            "proTeamAbbreviation": "ARI",
-            "nflByeWeek": 14,
+            "proTeamAbbreviation": "FA",
+            "nflByeWeek": 0,
             "positionEligibility": [
               "RB"
             ]
@@ -89039,8 +89039,8 @@
             "nameFull": "Jerome Ford",
             "nameShort": "J. Ford",
             "position": "RB",
-            "proTeamAbbreviation": "ARI",
-            "nflByeWeek": 14,
+            "proTeamAbbreviation": "FA",
+            "nflByeWeek": 0,
             "positionEligibility": [
               "RB"
             ]
@@ -115923,8 +115923,8 @@
             "nameFull": "Jerome Ford",
             "nameShort": "J. Ford",
             "position": "RB",
-            "proTeamAbbreviation": "ARI",
-            "nflByeWeek": 14,
+            "proTeamAbbreviation": "FA",
+            "nflByeWeek": 0,
             "positionEligibility": [
               "RB"
             ]
